@@ -46,6 +46,7 @@ Driven by a passion for protecting others, I am an aspiring Cloud SOC Analyst de
 
 - ## TryHackMe AI Security Technical Write-ups
   - **[Securing AI Systems](https://github.com/Will-B615/AI-Security/blob/main/README.md)**
+  - **[LLM Security](https://github.com/Will-B615/LLM-Security/blob/main/README.md)**
 
 - ## IT Projects
     - **[Designing a Busniess Computer](https://github.com/Will-B615/business-pc-setup/blob/main/README.md)**
